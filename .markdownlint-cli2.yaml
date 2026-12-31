@@ -1,0 +1,8 @@
+config:
+  MD013:
+    line_length: 160
+    tables: true
+    strict: true
+  # The cards on the home page are an HTML table.
+  MD033:
+    allowed_elements: [a, br, code, em, img, strong, table, td, tr]
