@@ -33,7 +33,7 @@ Everything is declared in code, reproducible from a command, and observable end 
 ## House rules
 
 - **Change things through pull requests.** Repository settings, descriptions, topics and rulesets live in
-  [tofu-github](https://github.com/JacobPEvans/tofu-github); UI changes get overwritten.
+  [tf-github](https://github.com/JacobPEvans/tf-github); UI changes get overwritten.
 - **Conventional Commits** keep the release robots happy: `fix:` is a patch, `feat:` a minor. Major releases are human-only.
 - **Pin the moving major tag.** Consumers use `v0` (Ansible `version: v0`, OpenTofu `?ref=v0`), never a commit SHA.
 - **Community first.** If a maintained, popular project already does the job, we use it and add a thin layer on top.
