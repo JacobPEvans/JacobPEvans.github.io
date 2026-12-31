@@ -31,6 +31,7 @@ A card is a table cell with a tile, a bold title, and one line of text:
 ```
 
 - Next to text, a tile is decoration: keep `alt=""`. A tile or button that stands alone needs a real `alt`.
+- Write titles in sentence case.
 - Keep title words short, about 10 letters, so they don't break on a phone.
 
 ## License
@@ -39,3 +40,4 @@ A card is a table cell with a tile, a bold title, and one line of text:
   trademarks of their owners.
 - All others: [Material Design Icons](https://github.com/Templarian/MaterialDesign), Apache License 2.0, recolored and
   placed on a tile.
+- Button lettering: outlines of [Geist](https://github.com/vercel/geist-font), SIL Open Font License 1.1.
