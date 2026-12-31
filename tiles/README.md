@@ -6,25 +6,38 @@ Static SVG icon tiles and buttons for README pages. They read well on light and 
 
 Nothing to install. Link to the published files:
 
-- Tile: `https://jacobpevans.github.io/tiles/<name>.svg`
+- Tile: `https://jacobpevans.github.io/tiles/<meaning>/<name>.svg`
 - Button: `https://jacobpevans.github.io/tiles/buttons/<name>.svg`
 
 Other pages use these addresses, so keep file names stable.
 
+## Colors
+
+The color says what a section is about. Give every section of a page one color, never two.
+
+| Folder | Color | Meaning |
+| --- | --- | --- |
+| `people` | Amber `#E6B35A` | People: who I am, what a person does or decides |
+| `ai` | Coral `#E06B4A` | AI: agents, models, and what they build |
+| `platform` | Reef green `#4FB3A9` | Platform and automation: systems, pipelines, tools |
+
+Diagrams use the same three colors for who does the work. The tiles directly in `tiles/` have mixed colors and stay
+only for pages that still link to them.
+
 ## Usage
 
-A card is a table cell with a tile, a bold title, and one line of text:
+A card is a table cell with a tile, a bold title, and one line of text. The tile and the title are one link:
 
 ```html
 <table>
   <tr>
     <td width="2000">
-      <img align="left" src="https://jacobpevans.github.io/tiles/agents.svg" width="40" height="48" alt="" />
-      <strong>Title</strong><br />One line of text
+      <a href="https://example.com"><img align="left" src="https://jacobpevans.github.io/tiles/ai/agents.svg" alt="" />
+      <strong>Title</strong></a><br />One line of text
     </td>
     <td width="2000">
-      <img align="left" src="https://jacobpevans.github.io/tiles/nix.svg" width="40" height="48" alt="" />
-      <strong>Title</strong><br />One line of text
+      <a href="https://example.com"><img align="left" src="https://jacobpevans.github.io/tiles/ai/nix.svg" alt="" />
+      <strong>Title</strong></a><br />One line of text
     </td>
   </tr>
 </table>
