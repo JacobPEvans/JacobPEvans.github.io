@@ -17,14 +17,14 @@ Everything is declared in code, reproducible from a command, and observable end 
 
 <table>
   <tr>
-    <td width="2000">
+    <td width="50%">
       <a href="https://github.com/JacobPEvans">
         <img align="left" hspace="8" src="https://jacobpevans.github.io/tiles/platform/cicd.svg" alt="">
         <strong>JacobPEvans HQ</strong></a><br>
       Shared workflows, GitHub-as-code, and a Bedrock-powered assistant<br>
       <em>We built it on Bedrock. Really.</em>
     </td>
-    <td width="2000">
+    <td width="50%">
       <a href="https://github.com/JacobPEvans-ai">
         <img align="left" hspace="8" src="https://jacobpevans.github.io/tiles/platform/agents.svg" alt="">
         <strong>JacobPEvans AI</strong></a><br>
